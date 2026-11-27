@@ -1,0 +1,7 @@
+# Nikon D7000 v1.05 Firmware Recovery Checksums
+# Expected size: 9437314 bytes
+
+a100e3299c8679bdbd04be97a5dfbe73cfcecc8a84eb131b7fb677552fd7c831  D7000_0105.bin  # role=STOCK size=9437314 crc16=0xb2ff
+91997e87838c4c1a258b2b03ef01dce4cdde42f08215fc170eaa20fa13cc41f6  D7000_0105_VI_CANARY.bin  # role=VI_CANARY size=9437314 crc16=0xb2ff
+c9ea7a8398563ddc21263fccf3e351793236950a47f15352d24b8ed1965ff0a6  D7000_0105_VI_SAFE.bin  # role=VI_SAFE size=9437314 crc16=0xb2ff
+26c8abfa23a844912591431af990dc519a865222e068f1aea769a822d0251061  D7000_0105_VI_MOD.bin  # role=VI_MOD size=9437314 crc16=0xb2ff

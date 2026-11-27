@@ -1,0 +1,30 @@
+{
+  "source": "C:\\Users\\Administrator\\Downloads\\nikon\\D7000Update\\D7000_0105.bin",
+  "source_size": 9437314,
+  "entry_count": 2,
+  "header_len": "0x70",
+  "package_crc16": "0xb2ff",
+  "package_crc_ok": true,
+  "entries": [
+    {
+      "name": "a750010400.bin",
+      "offset": 112,
+      "offset_hex": "0x70",
+      "size": 786432,
+      "size_hex": "0xc0000",
+      "crc16": "0xc21c",
+      "crc_ok": true,
+      "output_file": "C:\\Users\\Administrator\\Downloads\\nikon\\D7000Update\\unpacked\\a750010400.bin"
+    },
+    {
+      "name": "b750105a.bin",
+      "offset": 786546,
+      "offset_hex": "0xc0072",
+      "size": 8650750,
+      "size_hex": "0x83fffe",
+      "crc16": "0x1001",
+      "crc_ok": true,
+      "output_file": "C:\\Users\\Administrator\\Downloads\\nikon\\D7000Update\\unpacked\\b750105a.bin"
+    }
+  ]
+}
